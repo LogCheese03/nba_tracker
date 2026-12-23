@@ -8317,3 +8317,229 @@ date,item_id,item,source,market,subject,team,conference,wins,losses,win_pct,game
 2026-12-22,polymarket_title:TOR,Toronto Raptors,polymarket_title,title,TOR,TOR,East,,,,,,,,,1.4,1.3,1.5,,1610972.4253,159617.587,,
 2026-12-22,polymarket_title:UTAH,Utah Jazz,polymarket_title,title,UTAH,UTAH,West,,,,,,,,,0.15,0.1,0.2,,2005299.1001,136968.4814,,
 2026-12-22,polymarket_title:WSH,Washington Wizards,polymarket_title,title,WSH,WSH,East,,,,,,,,,0.15,0.1,0.2,,1417612.4637,508085.7029,,
+2026-12-23,espn_standings:ATL,Atlanta Hawks,espn_standings,standings,ATL,ATL,East,17,11,0.6071,3.5,113.7143,111.7857,1.9286,-1,,,,,,,,
+2026-12-23,espn_standings:BKN,Brooklyn Nets,espn_standings,standings,BKN,BKN,East,11,18,0.3793,10,110.5172,114.8621,-4.3448,2,,,,,,,,
+2026-12-23,espn_standings:BOS,Boston Celtics,espn_standings,standings,BOS,BOS,East,21,8,0.7241,0,113.8276,104.5172,9.3103,9,,,,,,,,
+2026-12-23,espn_standings:CHA,Charlotte Hornets,espn_standings,standings,CHA,CHA,East,10,18,0.3571,10.5,103.9286,108.4643,-4.5357,1,,,,,,,,
+2026-12-23,espn_standings:CHI,Chicago Bulls,espn_standings,standings,CHI,CHI,East,12,17,0.4138,9,114.931,119.1724,-4.2414,-2,,,,,,,,
+2026-12-23,espn_standings:CLE,Cleveland Cavaliers,espn_standings,standings,CLE,CLE,East,13,17,0.4333,8.5,115,117,-2,2,,,,,,,,
+2026-12-23,espn_standings:DAL,Dallas Mavericks,espn_standings,standings,DAL,DAL,West,16,11,0.5926,7,113.7407,111.6667,2.0741,1,,,,,,,,
+2026-12-23,espn_standings:DEN,Denver Nuggets,espn_standings,standings,DEN,DEN,West,15,12,0.5556,8,115.5185,115.037,0.4815,1,,,,,,,,
+2026-12-23,espn_standings:DET,Detroit Pistons,espn_standings,standings,DET,DET,East,16,12,0.5714,4.5,111.0357,107.2857,3.75,-1,,,,,,,,
+2026-12-23,espn_standings:GS,Golden State Warriors,espn_standings,standings,GS,GS,West,15,13,0.5357,8.5,113.2143,113.2143,0,1,,,,,,,,
+2026-12-23,espn_standings:HOU,Houston Rockets,espn_standings,standings,HOU,HOU,West,21,8,0.7241,3,118.0345,109.4483,8.5862,-1,,,,,,,,
+2026-12-23,espn_standings:IND,Indiana Pacers,espn_standings,standings,IND,IND,East,12,17,0.4138,9,113.8621,113.7586,0.1035,-1,,,,,,,,
+2026-12-23,espn_standings:LAC,LA Clippers,espn_standings,standings,LAC,LAC,West,5,23,0.1786,18.5,108.1429,116.0714,-7.9286,-8,,,,,,,,
+2026-12-23,espn_standings:LAL,Los Angeles Lakers,espn_standings,standings,LAL,LAL,West,23,6,0.7931,1,117.3793,111.7241,5.6552,5,,,,,,,,
+2026-12-23,espn_standings:MEM,Memphis Grizzlies,espn_standings,standings,MEM,MEM,West,20,11,0.6452,5,114.6774,108.9032,5.7742,1,,,,,,,,
+2026-12-23,espn_standings:MIA,Miami Heat,espn_standings,standings,MIA,MIA,East,20,9,0.6897,1,118.7931,115.8621,2.931,3,,,,,,,,
+2026-12-23,espn_standings:MIL,Milwaukee Bucks,espn_standings,standings,MIL,MIL,East,5,26,0.1613,17,109.6129,120.3871,-10.7742,-8,,,,,,,,
+2026-12-23,espn_standings:MIN,Minnesota Timberwolves,espn_standings,standings,MIN,MIN,West,20,10,0.6667,4.5,115.9333,108.8667,7.0667,-3,,,,,,,,
+2026-12-23,espn_standings:NO,New Orleans Pelicans,espn_standings,standings,NO,NO,West,8,23,0.2581,17,112.8064,118.9677,-6.1613,-5,,,,,,,,
+2026-12-23,espn_standings:NY,New York Knicks,espn_standings,standings,NY,NY,East,15,14,0.5172,6,109.0345,106.5862,2.4483,-2,,,,,,,,
+2026-12-23,espn_standings:OKC,Oklahoma City Thunder,espn_standings,standings,OKC,OKC,West,15,13,0.5357,8.5,113.2857,110.7143,2.5714,1,,,,,,,,
+2026-12-23,espn_standings:ORL,Orlando Magic,espn_standings,standings,ORL,ORL,East,15,13,0.5357,5.5,109.4286,108.5357,0.8929,1,,,,,,,,
+2026-12-23,espn_standings:PHI,Philadelphia 76ers,espn_standings,standings,PHI,PHI,East,19,10,0.6552,2,110.7241,111.9655,-1.2414,-1,,,,,,,,
+2026-12-23,espn_standings:PHX,Phoenix Suns,espn_standings,standings,PHX,PHX,West,15,14,0.5172,9,113.069,113.6897,-0.6207,5,,,,,,,,
+2026-12-23,espn_standings:POR,Portland Trail Blazers,espn_standings,standings,POR,POR,West,17,12,0.5862,7,113.1724,110.4828,2.6897,-1,,,,,,,,
+2026-12-23,espn_standings:SA,San Antonio Spurs,espn_standings,standings,SA,SA,West,25,6,0.8065,0,116.2581,106.1613,10.0968,2,,,,,,,,
+2026-12-23,espn_standings:SAC,Sacramento Kings,espn_standings,standings,SAC,SAC,West,4,24,0.1429,19.5,106.6429,118.7857,-12.1428,-2,,,,,,,,
+2026-12-23,espn_standings:TOR,Toronto Raptors,espn_standings,standings,TOR,TOR,East,12,16,0.4286,8.5,111.8929,111.5,0.3929,2,,,,,,,,
+2026-12-23,espn_standings:UTAH,Utah Jazz,espn_standings,standings,UTAH,UTAH,West,7,23,0.2333,17.5,110.8333,117.4333,-6.6,-5,,,,,,,,
+2026-12-23,espn_standings:WSH,Washington Wizards,espn_standings,standings,WSH,WSH,East,10,19,0.3448,11,108.7931,115.1724,-6.3793,-1,,,,,,,,
+2026-12-23,kalshi_mvp:alperen-sengun,Alperen Sengun,kalshi_mvp,mvp,alperen-sengun,,,,,,,,,,,1,0,1,1,,,348085.05,344936.39
+2026-12-23,kalshi_mvp:amen-thompson,Amen Thompson,kalshi_mvp,mvp,amen-thompson,,,,,,,,,,,1,0,1,1,,,3538.84,3532.84
+2026-12-23,kalshi_mvp:anthony-davis,Anthony Davis,kalshi_mvp,mvp,anthony-davis,,,,,,,,,,,1,0,1,1,,,27387.48,27377.48
+2026-12-23,kalshi_mvp:anthony-edwards,Anthony Edwards,kalshi_mvp,mvp,anthony-edwards,,,,,,,,,,,1,0,1,1,,,536625.92,422582.2
+2026-12-23,kalshi_mvp:austin-reaves,Austin Reaves,kalshi_mvp,mvp,austin-reaves,,,,,,,,,,,1,0,1,1,,,1734.85,1723.85
+2026-12-23,kalshi_mvp:cade-cunningham,Cade Cunningham,kalshi_mvp,mvp,cade-cunningham,,,,,,,,,,,1,0,1,1,,,263136.55,224980.32
+2026-12-23,kalshi_mvp:chet-holmgren,Chet Holmgren,kalshi_mvp,mvp,chet-holmgren,,,,,,,,,,,1,0,1,1,,,808.66,808.66
+2026-12-23,kalshi_mvp:cooper-flagg,Cooper Flagg,kalshi_mvp,mvp,cooper-flagg,,,,,,,,,,,2,0,1,2,,,796474.9,642737.09
+2026-12-23,kalshi_mvp:deni-avdija,Deni Avdija,kalshi_mvp,mvp,deni-avdija,,,,,,,,,,,1,0,1,1,,,170650.55,170650.55
+2026-12-23,kalshi_mvp:derrick-white,Derrick White,kalshi_mvp,mvp,derrick-white,,,,,,,,,,,1,0,1,1,,,1600.61,1600.61
+2026-12-23,kalshi_mvp:devin-booker,Devin Booker,kalshi_mvp,mvp,devin-booker,,,,,,,,,,,1,0,1,1,,,29868.66,29726
+2026-12-23,kalshi_mvp:donovan-mitchell,Donovan Mitchell,kalshi_mvp,mvp,donovan-mitchell,,,,,,,,,,,1,0,1,1,,,27751.64,27352.98
+2026-12-23,kalshi_mvp:dylan-harper,Dylan Harper,kalshi_mvp,mvp,dylan-harper,,,,,,,,,,,1,0,1,1,,,56574.51,56574.51
+2026-12-23,kalshi_mvp:evan-mobley,Evan Mobley,kalshi_mvp,mvp,evan-mobley,,,,,,,,,,,1,0,1,1,,,623.18,623.18
+2026-12-23,kalshi_mvp:giannis-antetokounmpo,Giannis Antetokounmpo,kalshi_mvp,mvp,giannis-antetokounmpo,,,,,,,,,,,3.5,3,4,4,,,803585.77,614576.4
+2026-12-23,kalshi_mvp:ivica-zubac,Ivica Zubac,kalshi_mvp,mvp,ivica-zubac,,,,,,,,,,,1,0,1,1,,,142.66,142.66
+2026-12-23,kalshi_mvp:jalen-brunson,Jalen Brunson,kalshi_mvp,mvp,jalen-brunson,,,,,,,,,,,1,0,1,1,,,305112.39,281256.36
+2026-12-23,kalshi_mvp:jalen-green,Jalen Green,kalshi_mvp,mvp,jalen-green,,,,,,,,,,,1,0,1,1,,,5005.63,5005.63
+2026-12-23,kalshi_mvp:jalen-johnson,Jalen Johnson,kalshi_mvp,mvp,jalen-johnson,,,,,,,,,,,1,0,1,1,,,73403.35,73403.35
+2026-12-23,kalshi_mvp:jalen-williams,Jalen Williams,kalshi_mvp,mvp,jalen-williams,,,,,,,,,,,1,0,1,1,,,1662.69,1662.69
+2026-12-23,kalshi_mvp:jamal-murray,Jamal Murray,kalshi_mvp,mvp,jamal-murray,,,,,,,,,,,1,0,1,1,,,1174.34,1174.34
+2026-12-23,kalshi_mvp:james-harden,James Harden,kalshi_mvp,mvp,james-harden,,,,,,,,,,,1,0,1,1,,,238.17,237.17
+2026-12-23,kalshi_mvp:jaren-jackson-jr,Jaren Jackson Jr.,kalshi_mvp,mvp,jaren-jackson-jr,,,,,,,,,,,1,0,1,1,,,142.66,142.66
+2026-12-23,kalshi_mvp:jarrett-allen,Jarrett Allen,kalshi_mvp,mvp,jarrett-allen,,,,,,,,,,,1,0,1,1,,,142.66,142.66
+2026-12-23,kalshi_mvp:jaylen-brown,Jaylen Brown,kalshi_mvp,mvp,jaylen-brown,,,,,,,,,,,1,0,1,1,,,185672.24,177355.39
+2026-12-23,kalshi_mvp:jayson-tatum,Jayson Tatum,kalshi_mvp,mvp,jayson-tatum,,,,,,,,,,,2.5,2,3,3,,,696706.74,525560.93
+2026-12-23,kalshi_mvp:jimmy-butler,Jimmy Butler,kalshi_mvp,mvp,jimmy-butler,,,,,,,,,,,1,0,1,1,,,142.66,142.66
+2026-12-23,kalshi_mvp:joel-embiid,Joel Embiid,kalshi_mvp,mvp,joel-embiid,,,,,,,,,,,1,0,1,1,,,122325.93,122183.27
+2026-12-23,kalshi_mvp:julius-randle,Julius Randle,kalshi_mvp,mvp,julius-randle,,,,,,,,,,,1,0,1,1,,,142.66,142.66
+2026-12-23,kalshi_mvp:karl-anthony-towns,Karl-Anthony Towns,kalshi_mvp,mvp,karl-anthony-towns,,,,,,,,,,,1,0,1,1,,,20911.85,20911.85
+2026-12-23,kalshi_mvp:kawhi-leonard,Kawhi Leonard,kalshi_mvp,mvp,kawhi-leonard,,,,,,,,,,,1,0,1,1,,,187.95,187.95
+2026-12-23,kalshi_mvp:kevin-durant,Kevin Durant,kalshi_mvp,mvp,kevin-durant,,,,,,,,,,,1,0,1,1,,,13193.69,13051.03
+2026-12-23,kalshi_mvp:kon-knueppel,Kon Knueppel,kalshi_mvp,mvp,kon-knueppel,,,,,,,,,,,1,0,1,1,,,880.24,880.24
+2026-12-23,kalshi_mvp:lamelo-ball,LaMelo Ball,kalshi_mvp,mvp,lamelo-ball,,,,,,,,,,,1,0,1,1,,,141616.88,141474.22
+2026-12-23,kalshi_mvp:lebron-james,LeBron James,kalshi_mvp,mvp,lebron-james,,,,,,,,,,,1,0,1,1,,,421677.12,398681.19
+2026-12-23,kalshi_mvp:luka-doncic,Luka Doncic,kalshi_mvp,mvp,luka-doncic,,,,,,,,,,,26,25,27,27,,,962765.21,563228.46
+2026-12-23,kalshi_mvp:mikal-bridges,Mikal Bridges,kalshi_mvp,mvp,mikal-bridges,,,,,,,,,,,1,0,1,1,,,142.66,142.66
+2026-12-23,kalshi_mvp:nikola-jokic,Nikola Jokić,kalshi_mvp,mvp,nikola-jokic,,,,,,,,,,,1,0,1,1,,,414246.03,383191.8
+2026-12-23,kalshi_mvp:og-anunoby,OG Anunoby,kalshi_mvp,mvp,og-anunoby,,,,,,,,,,,1,0,1,1,,,2854.69,2854.69
+2026-12-23,kalshi_mvp:paolo-banchero,Paolo Banchero,kalshi_mvp,mvp,paolo-banchero,,,,,,,,,,,1,0,1,1,,,36945.27,36945.27
+2026-12-23,kalshi_mvp:pascal-siakam,Pascal Siakam,kalshi_mvp,mvp,pascal-siakam,,,,,,,,,,,1,0,1,1,,,142.66,142.66
+2026-12-23,kalshi_mvp:paul-george,Paul George,kalshi_mvp,mvp,paul-george,,,,,,,,,,,1,0,1,1,,,3992.21,3992.21
+2026-12-23,kalshi_mvp:scottie-barnes,Scottie Barnes,kalshi_mvp,mvp,scottie-barnes,,,,,,,,,,,1,0,1,1,,,52464.79,52464.79
+2026-12-23,kalshi_mvp:shai-gilgeous-alexander,Shai Gilgeous-Alexander,kalshi_mvp,mvp,shai-gilgeous-alexander,,,,,,,,,,,1,0,1,1,,,522672.82,431178.14
+2026-12-23,kalshi_mvp:stephen-curry,Stephen Curry,kalshi_mvp,mvp,stephen-curry,,,,,,,,,,,1,0,1,1,,,781011.59,677871.96
+2026-12-23,kalshi_mvp:stephon-castle,Stephon Castle,kalshi_mvp,mvp,stephon-castle,,,,,,,,,,,1,0,1,1,,,3074.74,3074.74
+2026-12-23,kalshi_mvp:trae-young,Trae Young,kalshi_mvp,mvp,trae-young,,,,,,,,,,,1,0,1,1,,,13776.08,13776.08
+2026-12-23,kalshi_mvp:tyler-herro,Tyler Herro,kalshi_mvp,mvp,tyler-herro,,,,,,,,,,,1,0,1,1,,,1025.73,883.07
+2026-12-23,kalshi_mvp:tyrese-haliburton,Tyrese Haliburton,kalshi_mvp,mvp,tyrese-haliburton,,,,,,,,,,,1,0,1,1,,,205574.75,205129.09
+2026-12-23,kalshi_mvp:tyrese-maxey,Tyrese Maxey,kalshi_mvp,mvp,tyrese-maxey,,,,,,,,,,,1,0,1,1,,,715917.38,555076.45
+2026-12-23,kalshi_mvp:victor-wembanyama,Victor Wembanyama,kalshi_mvp,mvp,victor-wembanyama,,,,,,,,,,,68.5,68,69,68,,,766876.33,596975.32
+2026-12-23,kalshi_mvp:vj-edgecombe,VJ Edgecombe,kalshi_mvp,mvp,vj-edgecombe,,,,,,,,,,,1,0,1,1,,,1683.84,1683.84
+2026-12-23,kalshi_mvp:zion-williamson,Zion Williamson,kalshi_mvp,mvp,zion-williamson,,,,,,,,,,,1,0,1,1,,,15800.35,15800.35
+2026-12-23,kalshi_roy:aday-mara,Aday Mara,kalshi_roy,roy,aday-mara,,,,,,,,,,,1,0,1,1,,,388284.54,313019.3
+2026-12-23,kalshi_roy:aj-dybantsa,AJ Dybantsa,kalshi_roy,roy,aj-dybantsa,,,,,,,,,,,9.5,9,10,11,,,576343.09,336233.53
+2026-12-23,kalshi_roy:bennett-stirtz,Bennett Stirtz,kalshi_roy,roy,bennett-stirtz,,,,,,,,,,,1,0,1,1,,,31505.66,31497.66
+2026-12-23,kalshi_roy:brayden-burries,Brayden Burries,kalshi_roy,roy,brayden-burries,,,,,,,,,,,1,0,1,1,,,209481.91,202680.27
+2026-12-23,kalshi_roy:caleb-wilson,Caleb Wilson,kalshi_roy,roy,caleb-wilson,,,,,,,,,,,1.5,1,2,2,,,509336.33,323148.92
+2026-12-23,kalshi_roy:cameron-boozer,Cameron Boozer,kalshi_roy,roy,cameron-boozer,,,,,,,,,,,20.5,20,21,20,,,546963.8,379863.67
+2026-12-23,kalshi_roy:dailyn-swain,Dailyn Swain,kalshi_roy,roy,dailyn-swain,,,,,,,,,,,1,0,1,1,,,873.85,872.92
+2026-12-23,kalshi_roy:darius-acuff-jr,Darius Acuff Jr.,kalshi_roy,roy,darius-acuff-jr,,,,,,,,,,,40.5,40,41,40,,,668115.08,383175.37
+2026-12-23,kalshi_roy:darryn-peterson,Darryn Peterson,kalshi_roy,roy,darryn-peterson,,,,,,,,,,,1.5,1,2,1,,,503584.63,322526.88
+2026-12-23,kalshi_roy:hannes-steinbach,Hannes Steinbach,kalshi_roy,roy,hannes-steinbach,,,,,,,,,,,1,0,1,1,,,13018.04,13018.04
+2026-12-23,kalshi_roy:keaton-wagler,Keaton Wagler,kalshi_roy,roy,keaton-wagler,,,,,,,,,,,1,0,1,1,,,182844.57,166148.45
+2026-12-23,kalshi_roy:kingston-flemings,Kingston Flemings,kalshi_roy,roy,kingston-flemings,,,,,,,,,,,1,0,1,1,,,113199.22,109814.88
+2026-12-23,kalshi_roy:meleek-thomas,Meleek Thomas,kalshi_roy,roy,meleek-thomas,,,,,,,,,,,1,0,1,1,,,209.46,209.46
+2026-12-23,kalshi_roy:mikel-brown-jr,Mikel Brown Jr.,kalshi_roy,roy,mikel-brown-jr,,,,,,,,,,,2.5,2,3,3,,,397896.37,379004.59
+2026-12-23,kalshi_roy:morez-johnson-jr,Morez Johnson Jr.,kalshi_roy,roy,morez-johnson-jr,,,,,,,,,,,1,0,1,1,,,17161.82,16547.08
+2026-12-23,kalshi_roy:nate-ament,Nate Ament,kalshi_roy,roy,nate-ament,,,,,,,,,,,1,0,1,1,,,2557.66,2549.66
+2026-12-23,kalshi_roy:ryan-conwell,Ryan Conwell,kalshi_roy,roy,ryan-conwell,,,,,,,,,,,1,0,1,1,,,1646.17,1646.17
+2026-12-23,kalshi_roy:yaxel-lendeborg,Yaxel Lendeborg,kalshi_roy,roy,yaxel-lendeborg,,,,,,,,,,,18,17,19,19,,,859163.06,468917.89
+2026-12-23,kalshi_title:ATL,Atlanta Hawks,kalshi_title,title,ATL,ATL,East,,,,,,,,,2,0,2,2,,,2533087.64,2187885.07
+2026-12-23,kalshi_title:BKN,Brooklyn Nets,kalshi_title,title,BKN,BKN,East,,,,,,,,,1,0,1,1,,,23394.04,23383.04
+2026-12-23,kalshi_title:BOS,Boston Celtics,kalshi_title,title,BOS,BOS,East,,,,,,,,,11.5,11,12,12,,,3760968.6,3301205.61
+2026-12-23,kalshi_title:CHA,Charlotte Hornets,kalshi_title,title,CHA,CHA,East,,,,,,,,,1,0,1,1,,,260943.42,249689.01
+2026-12-23,kalshi_title:CHI,Chicago Bulls,kalshi_title,title,CHI,CHI,East,,,,,,,,,1,0,1,1,,,173654.45,173654.45
+2026-12-23,kalshi_title:CLE,Cleveland Cavaliers,kalshi_title,title,CLE,CLE,East,,,,,,,,,1.5,1,2,2,,,2532137.41,1907809.81
+2026-12-23,kalshi_title:DAL,Dallas Mavericks,kalshi_title,title,DAL,DAL,West,,,,,,,,,1.5,1,2,2,,,3792223.35,3335584.71
+2026-12-23,kalshi_title:DEN,Denver Nuggets,kalshi_title,title,DEN,DEN,West,,,,,,,,,1.5,1,2,2,,,2325491.41,1942607.13
+2026-12-23,kalshi_title:DET,Detroit Pistons,kalshi_title,title,DET,DET,East,,,,,,,,,3.5,3,4,3,,,2273181.31,1991185.89
+2026-12-23,kalshi_title:GS,Golden State Warriors,kalshi_title,title,GS,GS,West,,,,,,,,,2.5,2,3,3,,,6672856.89,4112403.54
+2026-12-23,kalshi_title:HOU,Houston Rockets,kalshi_title,title,HOU,HOU,West,,,,,,,,,6.5,6,7,7,,,3918226.93,2824741.64
+2026-12-23,kalshi_title:IND,Indiana Pacers,kalshi_title,title,IND,IND,East,,,,,,,,,1,0,1,1,,,2556524.83,1988228.2
+2026-12-23,kalshi_title:LAC,LA Clippers,kalshi_title,title,LAC,LAC,West,,,,,,,,,1,0,1,1,,,125743.3,120625.36
+2026-12-23,kalshi_title:LAL,Los Angeles Lakers,kalshi_title,title,LAL,LAL,West,,,,,,,,,6.5,6,7,7,,,5703975.83,4385767.17
+2026-12-23,kalshi_title:MEM,Memphis Grizzlies,kalshi_title,title,MEM,MEM,West,,,,,,,,,1,0,1,1,,,1522824.95,1509271.93
+2026-12-23,kalshi_title:MIA,Miami Heat,kalshi_title,title,MIA,MIA,East,,,,,,,,,4.5,4,5,5,,,6220007.02,4096839.72
+2026-12-23,kalshi_title:MIL,Milwaukee Bucks,kalshi_title,title,MIL,MIL,East,,,,,,,,,1,0,1,1,,,75915.46,75390.62
+2026-12-23,kalshi_title:MIN,Minnesota Timberwolves,kalshi_title,title,MIN,MIN,West,,,,,,,,,8.5,8,9,8,,,6751455.15,4063547.65
+2026-12-23,kalshi_title:NO,New Orleans Pelicans,kalshi_title,title,NO,NO,West,,,,,,,,,1,0,1,1,,,97331.46,97311.46
+2026-12-23,kalshi_title:NY,New York Knicks,kalshi_title,title,NY,NY,East,,,,,,,,,5.5,5,6,5,,,2330616.37,1760943.98
+2026-12-23,kalshi_title:OKC,Oklahoma City Thunder,kalshi_title,title,OKC,OKC,West,,,,,,,,,6.5,6,7,6,,,3901591.78,3094327.71
+2026-12-23,kalshi_title:ORL,Orlando Magic,kalshi_title,title,ORL,ORL,East,,,,,,,,,1,0,1,1,,,1814377.33,1386171.53
+2026-12-23,kalshi_title:PHI,Philadelphia 76ers,kalshi_title,title,PHI,PHI,East,,,,,,,,,8.5,8,9,9,,,12325572.77,7352121.76
+2026-12-23,kalshi_title:PHX,Phoenix Suns,kalshi_title,title,PHX,PHX,West,,,,,,,,,1,0,1,1,,,113528.97,113506.97
+2026-12-23,kalshi_title:POR,Portland Trail Blazers,kalshi_title,title,POR,POR,West,,,,,,,,,1.5,1,2,3,,,4102495.46,3002654.3
+2026-12-23,kalshi_title:SA,San Antonio Spurs,kalshi_title,title,SA,SA,West,,,,,,,,,26.5,26,27,27,,,3697263.31,2910197.54
+2026-12-23,kalshi_title:SAC,Sacramento Kings,kalshi_title,title,SAC,SAC,West,,,,,,,,,1,0,1,1,,,123006.17,123006.17
+2026-12-23,kalshi_title:TOR,Toronto Raptors,kalshi_title,title,TOR,TOR,East,,,,,,,,,1.5,1,2,2,,,2524488.54,1880457.97
+2026-12-23,kalshi_title:UTAH,Utah Jazz,kalshi_title,title,UTAH,UTAH,West,,,,,,,,,1,0,1,1,,,828563.76,815993.82
+2026-12-23,kalshi_title:WSH,Washington Wizards,kalshi_title,title,WSH,WSH,East,,,,,,,,,1,0,1,1,,,1293432.27,1245824.27
+2026-12-23,polymarket_mvp:alperen-sengun,Alperen Sengun,polymarket_mvp,mvp,alperen-sengun,,,,,,,,,,,0.35,0.3,0.4,,32776.0701,21205.0796,,
+2026-12-23,polymarket_mvp:anthony-davis,Anthony Davis,polymarket_mvp,mvp,anthony-davis,,,,,,,,,,,0.05,,0.1,,8583.365,18468.2482,,
+2026-12-23,polymarket_mvp:anthony-edwards,Anthony Edwards,polymarket_mvp,mvp,anthony-edwards,,,,,,,,,,,0.05,,0.1,,47635.3509,15541.7567,,
+2026-12-23,polymarket_mvp:austin-reaves,Austin Reaves,polymarket_mvp,mvp,austin-reaves,,,,,,,,,,,0.05,,0.1,,2100.87,19282.8631,,
+2026-12-23,polymarket_mvp:bam-adebayo,Bam Adebayo,polymarket_mvp,mvp,bam-adebayo,,,,,,,,,,,0.05,,0.1,,1263.671,19030.4276,,
+2026-12-23,polymarket_mvp:cade-cunningham,Cade Cunningham,polymarket_mvp,mvp,cade-cunningham,,,,,,,,,,,0.25,0.2,0.3,,37946.1918,15632.831,,
+2026-12-23,polymarket_mvp:cooper-flagg,Cooper Flagg,polymarket_mvp,mvp,cooper-flagg,,,,,,,,,,,0.25,0.2,0.3,,26733.2139,24270.2895,,
+2026-12-23,polymarket_mvp:deni-avdija,Deni Avdija,polymarket_mvp,mvp,deni-avdija,,,,,,,,,,,0.55,0.5,0.6,,69757.3771,11731.036,,
+2026-12-23,polymarket_mvp:devin-booker,Devin Booker,polymarket_mvp,mvp,devin-booker,,,,,,,,,,,0.05,,0.1,,6186.945,20630.4363,,
+2026-12-23,polymarket_mvp:donovan-mitchell,Donovan Mitchell,polymarket_mvp,mvp,donovan-mitchell,,,,,,,,,,,0.2,0.1,0.3,,22288.4789,18718.9669,,
+2026-12-23,polymarket_mvp:evan-mobley,Evan Mobley,polymarket_mvp,mvp,evan-mobley,,,,,,,,,,,0.05,,0.1,,1057.5,19821.3684,,
+2026-12-23,polymarket_mvp:giannis-antetokounmpo,Giannis Antetokounmpo,polymarket_mvp,mvp,giannis-antetokounmpo,,,,,,,,,,,3.35,3.2,3.5,,38067.589,13465.5878,,
+2026-12-23,polymarket_mvp:jalen-brunson,Jalen Brunson,polymarket_mvp,mvp,jalen-brunson,,,,,,,,,,,0.15,0.1,0.2,,33851.8142,23166.7324,,
+2026-12-23,polymarket_mvp:jalen-johnson,Jalen Johnson,polymarket_mvp,mvp,jalen-johnson,,,,,,,,,,,0.05,,0.1,,16449.0235,12513.8462,,
+2026-12-23,polymarket_mvp:jamal-murray,Jamal Murray,polymarket_mvp,mvp,jamal-murray,,,,,,,,,,,0.05,,0.1,,140.4,21018.7265,,
+2026-12-23,polymarket_mvp:james-harden,James Harden,polymarket_mvp,mvp,james-harden,,,,,,,,,,,0.05,,0.1,,,12835.2791,,
+2026-12-23,polymarket_mvp:jaylen-brown,Jaylen Brown,polymarket_mvp,mvp,jaylen-brown,,,,,,,,,,,0.05,,0.1,,15777.1321,17139.7615,,
+2026-12-23,polymarket_mvp:jayson-tatum,Jayson Tatum,polymarket_mvp,mvp,jayson-tatum,,,,,,,,,,,2.15,1.9,2.4,,33186.897,15786.0101,,
+2026-12-23,polymarket_mvp:joel-embiid,Joel Embiid,polymarket_mvp,mvp,joel-embiid,,,,,,,,,,,0.05,,0.1,,1141.9386,19337.6372,,
+2026-12-23,polymarket_mvp:karl-anthony-towns,Karl-Anthony Towns,polymarket_mvp,mvp,karl-anthony-towns,,,,,,,,,,,0.05,,0.1,,1586.895,20160.0194,,
+2026-12-23,polymarket_mvp:kawhi-leonard,Kawhi Leonard,polymarket_mvp,mvp,kawhi-leonard,,,,,,,,,,,0.05,,0.1,,6625.3296,17760.5942,,
+2026-12-23,polymarket_mvp:kevin-durant,Kevin Durant,polymarket_mvp,mvp,kevin-durant,,,,,,,,,,,0.05,,0.1,,1968.1453,19526.3605,,
+2026-12-23,polymarket_mvp:lamelo-ball,LaMelo Ball,polymarket_mvp,mvp,lamelo-ball,,,,,,,,,,,0.05,,0.1,,1129.2,20557.219,,
+2026-12-23,polymarket_mvp:lebron-james,LeBron James,polymarket_mvp,mvp,lebron-james,,,,,,,,,,,0.1,,0.2,,11855.1297,14520.7662,,
+2026-12-23,polymarket_mvp:luka-doncic,Luka Doncic,polymarket_mvp,mvp,luka-doncic,,,,,,,,,,,24.15,24.1,24.2,,70024.6293,10433.051,,
+2026-12-23,polymarket_mvp:nikola-jokic,Nikola Jokic,polymarket_mvp,mvp,nikola-jokic,,,,,,,,,,,0.75,0.6,0.9,,51174.1237,10555.9191,,
+2026-12-23,polymarket_mvp:paolo-banchero,Paolo Banchero,polymarket_mvp,mvp,paolo-banchero,,,,,,,,,,,0.05,,0.1,,6162.251,16946.3426,,
+2026-12-23,polymarket_mvp:scottie-barnes,Scottie Barnes,polymarket_mvp,mvp,scottie-barnes,,,,,,,,,,,0.2,0.1,0.3,,25644.5505,26297.372,,
+2026-12-23,polymarket_mvp:shai-gilgeous-alexander,Shai Gilgeous-Alexander,polymarket_mvp,mvp,shai-gilgeous-alexander,,,,,,,,,,,0.7,0.6,0.8,,39594.918,34534.3137,,
+2026-12-23,polymarket_mvp:stephen-curry,Stephen Curry,polymarket_mvp,mvp,stephen-curry,,,,,,,,,,,0.25,0.1,0.4,,47739.7056,10638.8894,,
+2026-12-23,polymarket_mvp:ty-jerome,Ty Jerome,polymarket_mvp,mvp,ty-jerome,,,,,,,,,,,0.05,,0.1,,4073.7563,14463.6699,,
+2026-12-23,polymarket_mvp:tyrese-haliburton,Tyrese Haliburton,polymarket_mvp,mvp,tyrese-haliburton,,,,,,,,,,,0.1,,0.2,,15680.645,10477.2542,,
+2026-12-23,polymarket_mvp:tyrese-maxey,Tyrese Maxey,polymarket_mvp,mvp,tyrese-maxey,,,,,,,,,,,0.15,0.1,0.2,,44075.3486,15525.7536,,
+2026-12-23,polymarket_mvp:victor-wembanyama,Victor Wembanyama,polymarket_mvp,mvp,victor-wembanyama,,,,,,,,,,,66.5,66,67,,93425.9517,5549.5755,,
+2026-12-23,polymarket_mvp:zion-williamson,Zion Williamson,polymarket_mvp,mvp,zion-williamson,,,,,,,,,,,0.05,,0.1,,157.4994,20839.6767,,
+2026-12-23,polymarket_roy:aday-mara,Aday Mara,polymarket_roy,roy,aday-mara,,,,,,,,,,,3.05,3,3.1,,37697.94,7008.1641,,
+2026-12-23,polymarket_roy:aj-dybantsa,AJ Dybantsa,polymarket_roy,roy,aj-dybantsa,,,,,,,,,,,9.5,8,11,,67648.5741,8428.0216,,
+2026-12-23,polymarket_roy:alex-karaban,Alex Karaban,polymarket_roy,roy,alex-karaban,,,,,,,,,,,0.05,,0.1,,9921.922,4667.5032,,
+2026-12-23,polymarket_roy:allen-graves,Allen Graves,polymarket_roy,roy,allen-graves,,,,,,,,,,,0.05,,0.1,,680910.9025,8384.6217,,
+2026-12-23,polymarket_roy:bennett-stirtz,Bennett Stirtz,polymarket_roy,roy,bennett-stirtz,,,,,,,,,,,0.15,0.1,0.2,,14518.0013,7745.9087,,
+2026-12-23,polymarket_roy:brayden-burries,Brayden Burries,polymarket_roy,roy,brayden-burries,,,,,,,,,,,0.2,0.1,0.3,,21686.3591,9094.9731,,
+2026-12-23,polymarket_roy:caleb-wilson,Caleb Wilson,polymarket_roy,roy,caleb-wilson,,,,,,,,,,,1.6,1.5,1.7,,57654.5777,5519.5705,,
+2026-12-23,polymarket_roy:cameron-boozer,Cameron Boozer,polymarket_roy,roy,cameron-boozer,,,,,,,,,,,20,18,22,,52012.1483,6424.3035,,
+2026-12-23,polymarket_roy:cameron-carr,Cameron Carr,polymarket_roy,roy,cameron-carr,,,,,,,,,,,0.1,,0.2,,15136.2204,4583.6656,,
+2026-12-23,polymarket_roy:chris-cenac-jr,Chris Cenac Jr.,polymarket_roy,roy,chris-cenac-jr,,,,,,,,,,,0.05,,0.1,,489910.7695,7180.842,,
+2026-12-23,polymarket_roy:christian-anderson,Christian Anderson,polymarket_roy,roy,christian-anderson,,,,,,,,,,,0.05,,0.1,,383743.0829,9597.517,,
+2026-12-23,polymarket_roy:dailyn-swain,Dailyn Swain,polymarket_roy,roy,dailyn-swain,,,,,,,,,,,0.05,,0.1,,3918.159,7164.0715,,
+2026-12-23,polymarket_roy:darius-acuff-jr,Darius Acuff Jr.,polymarket_roy,roy,darius-acuff-jr,,,,,,,,,,,44.5,44,45,,74231.9617,4402.8821,,
+2026-12-23,polymarket_roy:darryn-peterson,Darryn Peterson,polymarket_roy,roy,darryn-peterson,,,,,,,,,,,1.05,0.7,1.4,,52678.6376,6824.0887,,
+2026-12-23,polymarket_roy:ebuka-okorie,Ebuka Okorie,polymarket_roy,roy,ebuka-okorie,,,,,,,,,,,0.05,,0.1,,2624969.5523,8610.1679,,
+2026-12-23,polymarket_roy:hannes-steinbach,Hannes Steinbach,polymarket_roy,roy,hannes-steinbach,,,,,,,,,,,0.05,,0.1,,5441.362,7425.3796,,
+2026-12-23,polymarket_roy:jayden-quaintance,Jayden Quaintance,polymarket_roy,roy,jayden-quaintance,,,,,,,,,,,0.05,,0.1,,70373.8947,9745.717,,
+2026-12-23,polymarket_roy:joshua-jefferson,Joshua Jefferson,polymarket_roy,roy,joshua-jefferson,,,,,,,,,,,0.05,,0.1,,82451.0532,12560.282,,
+2026-12-23,polymarket_roy:karim-lopez,Karim López,polymarket_roy,roy,karim-lopez,,,,,,,,,,,0.05,,0.1,,7872.038,4750.6292,,
+2026-12-23,polymarket_roy:keaton-wagler,Keaton Wagler,polymarket_roy,roy,keaton-wagler,,,,,,,,,,,0.75,0.2,1.3,,21816.1949,11469.1767,,
+2026-12-23,polymarket_roy:kingston-flemings,Kingston Flemings,polymarket_roy,roy,kingston-flemings,,,,,,,,,,,1.6,0.4,2.8,,302247.2912,3986.4958,,
+2026-12-23,polymarket_roy:koa-peat,Koa Peat,polymarket_roy,roy,koa-peat,,,,,,,,,,,0.05,,0.1,,8803.6988,4599.9617,,
+2026-12-23,polymarket_roy:labaron-philon-jr,Labaron Philon Jr.,polymarket_roy,roy,labaron-philon-jr,,,,,,,,,,,0.05,,0.1,,331999.9769,2744.6177,,
+2026-12-23,polymarket_roy:mikel-brown-jr,Mikel Brown Jr.,polymarket_roy,roy,mikel-brown-jr,,,,,,,,,,,1.9,0.3,3.5,,22365.6751,8362.8839,,
+2026-12-23,polymarket_roy:morez-johnson-jr,Morez Johnson Jr.,polymarket_roy,roy,morez-johnson-jr,,,,,,,,,,,0.05,,0.1,,5741.6038,9114.7864,,
+2026-12-23,polymarket_roy:nate-ament,Nate Ament,polymarket_roy,roy,nate-ament,,,,,,,,,,,0.05,,0.1,,15415.5,3761.6053,,
+2026-12-23,polymarket_roy:sergio-de-larrea,Sergio De Larrea,polymarket_roy,roy,sergio-de-larrea,,,,,,,,,,,0.05,,0.1,,14688.2308,2480.5962,,
+2026-12-23,polymarket_roy:tarris-reed-jr,Tarris Reed Jr.,polymarket_roy,roy,tarris-reed-jr,,,,,,,,,,,0.05,,0.1,,1821525.8145,13419.5692,,
+2026-12-23,polymarket_roy:yaxel-lendeborg,Yaxel Lendeborg,polymarket_roy,roy,yaxel-lendeborg,,,,,,,,,,,22.05,19.7,24.4,,74758.9087,7207.9987,,
+2026-12-23,polymarket_roy:zuby-ejiofor,Zuby Ejiofor,polymarket_roy,roy,zuby-ejiofor,,,,,,,,,,,0.25,,0.5,,1087783.8221,2650.4433,,
+2026-12-23,polymarket_title:ATL,Atlanta Hawks,polymarket_title,title,ATL,ATL,East,,,,,,,,,1.05,1,1.1,,1789361.2354,286357.6697,,
+2026-12-23,polymarket_title:BKN,Brooklyn Nets,polymarket_title,title,BKN,BKN,East,,,,,,,,,0.05,,0.1,,1188358.2082,715902.2133,,
+2026-12-23,polymarket_title:BOS,Boston Celtics,polymarket_title,title,BOS,BOS,East,,,,,,,,,13.5,13,14,,1794180.3946,306153.8272,,
+2026-12-23,polymarket_title:CHA,Charlotte Hornets,polymarket_title,title,CHA,CHA,East,,,,,,,,,0.15,0.1,0.2,,1706035.2233,330782.1957,,
+2026-12-23,polymarket_title:CHI,Chicago Bulls,polymarket_title,title,CHI,CHI,East,,,,,,,,,0.15,0.1,0.2,,1848217.241,214917.2893,,
+2026-12-23,polymarket_title:CLE,Cleveland Cavaliers,polymarket_title,title,CLE,CLE,East,,,,,,,,,1.55,1.5,1.6,,1538574.4398,563952.7491,,
+2026-12-23,polymarket_title:DAL,Dallas Mavericks,polymarket_title,title,DAL,DAL,West,,,,,,,,,0.65,0.6,0.7,,1813789.4635,217573.3908,,
+2026-12-23,polymarket_title:DEN,Denver Nuggets,polymarket_title,title,DEN,DEN,West,,,,,,,,,2.35,2.3,2.4,,1815462.0191,396609.4767,,
+2026-12-23,polymarket_title:DET,Detroit Pistons,polymarket_title,title,DET,DET,East,,,,,,,,,3.75,3.7,3.8,,1546239.5034,228264.3764,,
+2026-12-23,polymarket_title:GS,Golden State Warriors,polymarket_title,title,GS,GS,West,,,,,,,,,1.55,1.5,1.6,,2370466.8747,162378.7588,,
+2026-12-23,polymarket_title:HOU,Houston Rockets,polymarket_title,title,HOU,HOU,West,,,,,,,,,6.35,6.3,6.4,,2206517.4634,215607.839,,
+2026-12-23,polymarket_title:IND,Indiana Pacers,polymarket_title,title,IND,IND,East,,,,,,,,,0.9,0.8,1,,1527226.9364,189246.7053,,
+2026-12-23,polymarket_title:LAC,LA Clippers,polymarket_title,title,LAC,LAC,West,,,,,,,,,0.05,,0.1,,1037100.5309,917326.6202,,
+2026-12-23,polymarket_title:LAL,Los Angeles Lakers,polymarket_title,title,LAL,LAL,West,,,,,,,,,5.35,5.3,5.4,,1897610.5562,179528.2899,,
+2026-12-23,polymarket_title:MEM,Memphis Grizzlies,polymarket_title,title,MEM,MEM,West,,,,,,,,,0.95,0.9,1,,1721789.6708,436220.4598,,
+2026-12-23,polymarket_title:MIA,Miami Heat,polymarket_title,title,MIA,MIA,East,,,,,,,,,4.65,4.6,4.7,,1715202.1569,290825.3386,,
+2026-12-23,polymarket_title:MIL,Milwaukee Bucks,polymarket_title,title,MIL,MIL,East,,,,,,,,,0.05,,0.1,,1108537.0415,626137.1896,,
+2026-12-23,polymarket_title:MIN,Minnesota Timberwolves,polymarket_title,title,MIN,MIN,West,,,,,,,,,8.25,8.2,8.3,,1888718.6642,121176.1474,,
+2026-12-23,polymarket_title:NO,New Orleans Pelicans,polymarket_title,title,NO,NO,West,,,,,,,,,0.05,,0.1,,1550004.7025,561384.6133,,
+2026-12-23,polymarket_title:NY,New York Knicks,polymarket_title,title,NY,NY,East,,,,,,,,,6.5,6,7,,1382585.5859,298650.7692,,
+2026-12-23,polymarket_title:OKC,Oklahoma City Thunder,polymarket_title,title,OKC,OKC,West,,,,,,,,,8.5,8,9,,1726533.9155,297192.0846,,
+2026-12-23,polymarket_title:ORL,Orlando Magic,polymarket_title,title,ORL,ORL,East,,,,,,,,,1.15,1.1,1.2,,1898243.0162,362034.4132,,
+2026-12-23,polymarket_title:PHI,Philadelphia 76ers,polymarket_title,title,PHI,PHI,East,,,,,,,,,7.75,7.7,7.8,,2610557.3116,245183.5359,,
+2026-12-23,polymarket_title:PHX,Phoenix Suns,polymarket_title,title,PHX,PHX,West,,,,,,,,,0.35,0.3,0.4,,2037737.0844,257125.236,,
+2026-12-23,polymarket_title:POR,Portland Trail Blazers,polymarket_title,title,POR,POR,West,,,,,,,,,1.85,1.8,1.9,,2098085.3316,287144.3742,,
+2026-12-23,polymarket_title:SA,San Antonio Spurs,polymarket_title,title,SA,SA,West,,,,,,,,,26.5,26,27,,1604481.2872,189346.9805,,
+2026-12-23,polymarket_title:SAC,Sacramento Kings,polymarket_title,title,SAC,SAC,West,,,,,,,,,0.05,,0.1,,801079.4643,945711.1214,,
+2026-12-23,polymarket_title:TOR,Toronto Raptors,polymarket_title,title,TOR,TOR,East,,,,,,,,,1.35,1.3,1.4,,1610972.4253,153586.4329,,
+2026-12-23,polymarket_title:UTAH,Utah Jazz,polymarket_title,title,UTAH,UTAH,West,,,,,,,,,0.15,0.1,0.2,,2005299.1001,135784.867,,
+2026-12-23,polymarket_title:WSH,Washington Wizards,polymarket_title,title,WSH,WSH,East,,,,,,,,,0.15,0.1,0.2,,1418132.4637,499045.6039,,
